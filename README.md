@@ -1,16 +1,37 @@
-# React + Vite
+# React Movie App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This repository contains a React + Vite movie/show browser migrated to use the TVmaze API. It includes:
 
-Currently, two official plugins are available:
+- Search and listing of shows
+- Show detail page with summary, cast, seasons, and episodes
+- Local favourites persisted to `localStorage`
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Live demo: https://react-movie-app-omega-one.vercel.app/
 
-## React Compiler
+Quick start
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+# from this project folder
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
+Build for production
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm run build
+```
+
+Notes
+
+- The app uses TVmaze public APIs; no API key is required.
+- If you deploy to a different URL, update the Live demo link above.
+
+Files of interest
+
+- `src/pages/Home.jsx` — show listing and search
+- `src/pages/ShowDetail.jsx` — detail page with cast/seasons/episodes
+- `src/components/MovieCard.jsx` — card UI and favourites toggle
+- `src/services/api.js` — TVmaze client and normalizers
+
+If you want me to add a more detailed README (screenshots, CI/CD, environment variables), tell me what to include and I will update it.
